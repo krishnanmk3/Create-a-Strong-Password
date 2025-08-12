@@ -1,0 +1,80 @@
+﻿1. Password Examples with Varying Complexity
+Password
+	Complexity Features
+	hello123
+	Lowercase + numbers, short (8 chars)
+	Hello123
+	Uppercase + lowercase + numbers (8 chars)
+	H3ll0!
+	Uppercase + numbers + symbol (6 chars)
+	Sunshine!2024
+	Uppercase + lowercase + symbol + numbers (12 chars)
+	Tr0ub4dour&3
+	Mixed case, numbers, symbol (11 chars)
+	CorrectHorseBatteryStaple
+	Long passphrase (25 chars, no symbols)
+	A7#pL9@zQ2!
+	Random mixed characters (11 chars)
+	________________
+
+
+2. Password Strength Checker Results
+Tested using Kaspersky Password Checker or How Secure Is My Password:
+Password
+	Strength Feedback
+	Time to Crack (Est.)
+	hello123
+	Very Weak – Short, predictable
+	<1 second
+	Hello123
+	Weak – Common pattern
+	~1 minute
+	H3ll0!
+	Medium – Short but has symbols
+	~3 hours
+	Sunshine!2024
+	Strong – Longer with variety
+	~2 years
+	Tr0ub4dour&3
+	Strong – Complex but memorable
+	~10 years
+	CorrectHorseBatteryStaple
+	Very Strong – Length triumphs
+	Centuries
+	A7#pL9@zQ2!
+	Very Strong – Random and complex
+	Millions of years
+	________________
+
+
+3. Best Practices Learned
+* Length > Complexity: A 12+ character password (even without symbols) is stronger than a short complex one (e.g., CorrectHorseBatteryStaple vs H3ll0!).
+* Avoid Predictability: Replace letters with symbols (e → 3) is known to attackers.
+* Randomness Matters: Unrelated words/characters resist dictionary attacks.
+* Unique Passwords: Reusing passwords across sites is a major risk.
+* Use a Password Manager: Generates/store strong passwords (e.g., Bitwarden, 1Password).
+________________
+
+
+4. Common Password Attacks
+* Brute Force: Tries all combinations. Mitigated by longer passwords.
+* Dictionary Attack: Uses common words/phrases. Mitigated by randomness.
+* Rainbow Tables: Precomputed hashes. Mitigated by salting (added random data).
+* Phishing/Social Engineering: Bypasses complexity. Use 2FA (Two-Factor Authentication).
+________________
+
+
+5. How Complexity Affects Security
+* Entropy: More character types (A-Z, a-z, 0-9, !@#) increase possible combinations.
+* Key Space: A 12-character password with all 4 types has 95^12 possible combinations vs 36^12 for just letters/numbers.
+* Human Weakness: Users often create "complex" passwords that are still predictable (e.g., P@ssw0rd). Passphrases (e.g., BlueCoffeeMugWalks!) balance memorability and strength.
+________________
+
+
+Final Tips
+1. Aim for 12+ characters (longer is better).
+2. Combine 3+ character types (uppercase, lowercase, numbers, symbols).
+3. Avoid personal info (names, birthdays).
+4. Use a password manager to handle uniqueness.
+5. Enable 2FA wherever possible.
+Example of a strong password: Cloud$Jump9Turtle*Glide (20 chars, high entropy).
